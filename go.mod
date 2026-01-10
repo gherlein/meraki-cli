@@ -11,7 +11,7 @@ require (
 	github.com/go-openapi/swag v0.19.8
 	github.com/go-openapi/validate v0.19.7
 	github.com/pkg/profile v1.4.0
-	github.com/sirupsen/logrus v1.5.0
-	github.com/stretchr/testify v1.4.0
+	github.com/sirupsen/logrus v1.8.3
+	github.com/stretchr/testify v1.7.0
 	gopkg.in/alecthomas/kingpin.v2 v2.2.6
 )
